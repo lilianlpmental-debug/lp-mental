@@ -2033,6 +2033,65 @@
   [data-page="parcours"] .cta-link{ color:#fff; font-size:14px; border-bottom:1px solid rgba(255,255,255,.5); text-decoration:none; }
   [data-page="contact"] .contact-audit{ margin-top:14px; font-size:15px; line-height:1.6; }
   [data-page="contact"] .contact-audit a{ color:var(--accent); font-weight:600; border-bottom:1px solid currentColor; text-decoration:none; }
+
+  /* ===== Accompagnements sur l'accueil ===== */
+  [data-page="accueil"] .acc{ padding:110px 0; background:#fff; border-top:1px solid var(--line); }
+  [data-page="accueil"] .acc-head{ max-width:780px; margin-bottom:48px; }
+  [data-page="accueil"] .acc-lead{ font-size:17px; line-height:1.65; color:var(--ink-soft); margin-top:18px; }
+  [data-page="accueil"] .acc-grid{ display:grid; grid-template-columns:repeat(3,1fr); gap:20px; align-items:stretch; }
+  [data-page="accueil"] .acc-card{ display:flex; flex-direction:column; background:var(--bg-soft); border:1px solid var(--line); border-radius:16px; padding:28px 26px; }
+  [data-page="accueil"] .acc-card--feat{ background:linear-gradient(160deg,#3d0a26 0%,#6b1846 70%,#8a2363 100%); color:#fff; border-color:transparent; box-shadow:0 24px 50px -28px rgba(61,10,38,.7); }
+  [data-page="accueil"] .acc-tag{ font-size:11px; font-weight:700; letter-spacing:.16em; text-transform:uppercase; color:var(--accent); }
+  [data-page="accueil"] .acc-card--feat .acc-tag{ color:rgba(255,255,255,.8); }
+  [data-page="accueil"] .acc-card h3{ font-weight:300; font-size:28px; line-height:1.15; margin-top:10px; }
+  [data-page="accueil"] .acc-card h3 em{ font-family:'Playfair Display',serif; font-style:italic; font-weight:700; color:var(--accent); }
+  [data-page="accueil"] .acc-card--feat h3 em{ color:#fff; }
+  [data-page="accueil"] .acc-base{ font-size:15px; line-height:1.55; color:var(--ink-soft); margin-top:10px; min-height:46px; }
+  [data-page="accueil"] .acc-card--feat .acc-base{ color:rgba(255,255,255,.85); }
+  [data-page="accueil"] .acc-price{ display:flex; align-items:baseline; gap:12px; flex-wrap:wrap; margin:20px 0 18px; padding:16px 0; border-top:1px solid var(--line); border-bottom:1px solid var(--line); }
+  [data-page="accueil"] .acc-card--feat .acc-price{ border-color:rgba(255,255,255,.2); }
+  [data-page="accueil"] .acc-price strong{ font-size:32px; font-weight:600; letter-spacing:-.01em; }
+  [data-page="accueil"] .acc-price span{ font-size:13px; color:var(--ink-mute); }
+  [data-page="accueil"] .acc-card--feat .acc-price span{ color:rgba(255,255,255,.75); }
+  [data-page="accueil"] .acc-label{ font-size:11px; font-weight:700; letter-spacing:.14em; text-transform:uppercase; color:var(--ink-mute); margin-bottom:8px; }
+  [data-page="accueil"] .acc-card--feat .acc-label{ color:rgba(255,255,255,.7); }
+  [data-page="accueil"] .acc-card ul{ list-style:none; display:flex; flex-direction:column; gap:8px; flex:1; }
+  [data-page="accueil"] .acc-card li{ font-size:15px; line-height:1.45; padding-left:18px; position:relative; }
+  [data-page="accueil"] .acc-card li::before{ content:''; position:absolute; left:0; top:8px; width:7px; height:7px; border-radius:50%; background:var(--accent); }
+  [data-page="accueil"] .acc-card--feat li::before{ background:#fff; }
+  [data-page="accueil"] .acc-actions{ display:flex; flex-direction:column; gap:10px; margin-top:24px; }
+  [data-page="accueil"] .acc-btn{ text-align:center; background:var(--accent); color:#fff; padding:13px 18px; border-radius:999px; font-size:15px; font-weight:500; transition:background .2s; }
+  [data-page="accueil"] .acc-btn:hover{ background:var(--accent-deep); }
+  [data-page="accueil"] .acc-card--feat .acc-btn{ background:#fff; color:var(--accent-deep); }
+  [data-page="accueil"] .acc-more{ text-align:center; font-size:14px; color:var(--accent); text-decoration:underline; text-underline-offset:3px; }
+  [data-page="accueil"] .acc-card--feat .acc-more{ color:#fff; }
+  [data-page="accueil"] .acc-foot{ margin-top:32px; font-size:16px; line-height:1.6; color:var(--ink-soft); text-align:center; }
+  [data-page="accueil"] .acc-foot a{ color:var(--accent); font-weight:600; border-bottom:1px solid currentColor; }
+  @media (max-width: 900px){ [data-page="accueil"] .acc-grid{ grid-template-columns:1fr; } [data-page="accueil"] .acc{ padding:72px 0; } [data-page="accueil"] .acc-base{ min-height:0; } }
+
+  /* ===== Frise du parcours ===== */
+  .fz{ position:relative; margin:44px 0 70px; font-family:'Inter',sans-serif; }
+  .fz-bar{ display:flex; gap:4px; border-radius:12px; overflow:hidden; }
+  .fz-seg{ color:#fff; padding:16px 18px; min-width:0; }
+  .fz-seg b{ display:block; font-size:11px; font-weight:700; letter-spacing:.14em; text-transform:uppercase; opacity:.85; }
+  .fz-seg span{ display:block; font-family:'Playfair Display',serif; font-style:italic; font-weight:700; font-size:20px; margin-top:4px; }
+  .fz-seg.s1{ background:#a02670; } .fz-seg.s2{ background:#6b1846; } .fz-seg.s3{ background:#3d0a26; }
+  .fz-stops{ position:relative; height:52px; }
+  .fz-stop{ position:absolute; top:0; transform:translateX(-100%); text-align:right; padding-right:2px; white-space:nowrap; }
+  .fz-stop i{ display:block; width:2px; height:14px; background:#1a0f1c; margin:0 0 6px auto; }
+  .fz-stop strong{ display:block; font-size:14px; font-weight:600; color:#1a0f1c; }
+  .fz-stop span{ display:block; font-size:13px; color:#6b6070; }
+  .fz-note{ max-width:780px; font-size:15px; line-height:1.6; color:#2d1f30; background:#f5e8ee; border-radius:12px; padding:14px 18px; margin:-36px 0 36px; }
+  .mb{ display:flex; gap:3px; margin:12px 0 4px; height:8px; }
+  .mb i{ border-radius:4px; background:rgba(107,24,70,.14); }
+  .mb i.on{ background:#a02670; } .mb i.on:nth-child(2){ background:#6b1846; } .mb i.on:nth-child(3){ background:#3d0a26; }
+  .acc-card--feat .mb i{ background:rgba(255,255,255,.2); } .acc-card--feat .mb i.on{ background:#fff; }
+  [data-page="accueil"] .acc-scope{ font-size:13px; font-weight:600; color:var(--accent); margin-top:6px; }
+  [data-page="accueil"] .acc-card--feat .acc-scope{ color:#fff; }
+  @media (max-width: 700px){
+    .fz-bar{ flex-direction:column; } .fz-seg{ flex:none !important; }
+    .fz-stops{ display:none; } .fz{ margin-bottom:24px; } .fz-note{ margin-top:0; }
+  }
 </style>
 </head>
 <body>
@@ -2046,7 +2105,7 @@
   </a>
   <nav class="nav-links">
     <a href="#accueil" class="nav-link" data-target="accueil">Accueil</a>
-    <a href="#parcours" class="nav-link" data-target="parcours">L'accompagnement</a>
+    <a href="#parcours" class="nav-link" data-target="parcours">Les accompagnements</a>
     <a href="#audit" class="nav-link" data-target="audit">S'évaluer</a>
     <a href="#contact" class="nav-link" data-target="contact">Contact</a>
   </nav>
@@ -2057,7 +2116,7 @@
 <div class="mobile-menu" id="mobileMenu" role="dialog" aria-label="Menu">
   <button class="mm-close" id="mmClose" type="button" aria-label="Fermer le menu">×</button>
   <a href="#accueil" class="mm-link" data-target="accueil">Accueil</a>
-  <a href="#parcours" class="mm-link" data-target="parcours">L'accompagnement</a>
+  <a href="#parcours" class="mm-link" data-target="parcours">Les accompagnements</a>
   <a href="#audit" class="mm-link" data-target="audit">S'évaluer</a>
   <a href="#contact" class="mm-link" data-target="contact">Contact</a>
   <div class="mm-foot"><a href="tel:+33626852680">06 26 85 26 80</a><a href="mailto:Lilian.lpmental@gmail.com">Lilian.lpmental@gmail.com</a><span>En visio partout · Présentiel à Pau</span></div>
@@ -2086,7 +2145,7 @@
         Évaluer mes habiletés mentales
         <span class="arrow">→</span>
       </a>
-      <a href="#parcours" class="hero-ghost">Découvrir l'accompagnement</a>
+      <a href="#accueil-accompagnements" class="hero-ghost">Voir les accompagnements</a>
     </div>
     <p class="hero-note">Questionnaire en ligne · 15 minutes · retour personnalisé</p>
   </div>
@@ -2147,6 +2206,75 @@
       </a>
     </div>
 
+  </div>
+</section>
+
+<!-- ============ ACCOMPAGNEMENTS ============ -->
+<section class="acc" id="accompagnements" data-screen-label="03a Accompagnements">
+  <div class="container">
+    <div class="acc-head">
+      <div class="approach-eyebrow">§ Les accompagnements</div>
+      <h2 class="approach-title">Un seul parcours,<br/><em>vous choisissez jusqu'où</em> aller.</h2>
+      <p class="acc-lead">On avance toujours dans le même ordre : d'abord vous-même, puis vos relations avec les autres, puis votre place dans le groupe. Il est difficile de bien vivre sa relation avec l'entraîneur ou son rôle dans l'équipe sans avoir compris son propre fonctionnement.</p>
+    </div>
+    <div class="fz" role="img" aria-label="Un parcours de 10 mois : mois 1 et 2 avec vous-même, mois 3 à 6 avec les autres, mois 7 à 10 avec le groupe. On peut s'arrêter à 2, 6 ou 10 mois.">
+  <div class="fz-bar">
+    <div class="fz-seg s1" style="flex:2"><b>Mois 1 et 2</b><span>Avec vous-même</span></div>
+    <div class="fz-seg s2" style="flex:4"><b>Mois 3 à 6</b><span>Avec les autres</span></div>
+    <div class="fz-seg s3" style="flex:4"><b>Mois 7 à 10</b><span>Avec le groupe</span></div>
+  </div>
+  <div class="fz-stops">
+    <div class="fz-stop" style="left:20%"><i></i><strong>2 mois</strong><span>Les fondations</span></div>
+    <div class="fz-stop" style="left:60%"><i></i><strong>6 mois</strong><span>Vous et les autres</span></div>
+    <div class="fz-stop fz-end" style="left:100%"><i></i><strong>10 mois</strong><span>Le parcours complet</span></div>
+  </div>
+</div>
+    <p class="fz-note">Le questionnaire évalue les 3 échelles dès le départ. Même en 2 mois, vous avez donc une vision complète de votre profil et vous savez ce qui vous attend ensuite. Vous pouvez prolonger à tout moment.</p>
+    <div class="acc-grid">
+      <article class="acc-card">
+        <div class="acc-tag">2 mois · 5 séances</div>
+        <div class="mb" aria-hidden="true"><i class="on" style="flex:2"></i><i class="" style="flex:4"></i><i class="" style="flex:4"></i></div>
+        <h3>Les <em>fondations</em></h3>
+        <p class="acc-scope">Avec vous-même</p>
+        <p class="acc-base">Mieux vous connaître pour mieux performer.</p>
+        <div class="acc-price"><strong>400 €</strong><span>200 €/mois · séances d'1h</span></div>
+        <div class="acc-label">Ce qu'on travaille</div>
+        <ul><li>Le questionnaire et la lecture de votre profil</li><li>Vos émotions avant et pendant la compétition</li><li>Votre motivation et ce qui vous fait avancer</li><li>Vos valeurs et votre façon de vivre la pression</li></ul>
+        <div class="acc-actions">
+          <a href="#contact-offer-parcours1" class="acc-btn">Choisir cette formule</a>
+          <a href="#parcours-tarif" class="acc-more">Voir le détail des séances</a>
+        </div>
+      </article>
+      <article class="acc-card acc-card--feat">
+        <div class="acc-tag">6 mois · 15 séances</div>
+        <div class="mb" aria-hidden="true"><i class="on" style="flex:2"></i><i class="on" style="flex:4"></i><i class="" style="flex:4"></i></div>
+        <h3>Vous et <em>les autres</em></h3>
+        <p class="acc-scope">Avec vous-même, puis avec les autres</p>
+        <p class="acc-base">Les fondations, puis vos relations avec votre entraîneur, vos coéquipiers et votre staff.</p>
+        <div class="acc-price"><strong>1 050 €</strong><span>175 €/mois · séances d'1h</span></div>
+        <div class="acc-label">Ce qu'on travaille</div>
+        <ul><li>Les 2 mois des fondations</li><li>La relation avec votre entraîneur</li><li>La communication, les désaccords et la concurrence</li><li>Les débriefs après compétition</li></ul>
+        <div class="acc-actions">
+          <a href="#contact-offer-parcours2" class="acc-btn">Choisir cette formule</a>
+          <a href="#parcours-tarif" class="acc-more">Voir le détail des séances</a>
+        </div>
+      </article>
+      <article class="acc-card">
+        <div class="acc-tag">10 mois · 25 séances</div>
+        <div class="mb" aria-hidden="true"><i class="on" style="flex:2"></i><i class="on" style="flex:4"></i><i class="on" style="flex:4"></i></div>
+        <h3>Le parcours <em>complet</em></h3>
+        <p class="acc-scope">Avec vous-même, les autres, puis le groupe</p>
+        <p class="acc-base">Les 6 premiers mois, puis votre place dans le collectif et votre influence sur sa dynamique.</p>
+        <div class="acc-price"><strong>1 500 €</strong><span>150 €/mois · séances d'1h</span></div>
+        <div class="acc-label">Ce qu'on travaille</div>
+        <ul><li>Les 6 mois précédents</li><li>Votre place et votre rôle dans le groupe</li><li>Le leadership auprès de vos coéquipiers</li><li>Les moments clés : sélections, blessures, méforme</li></ul>
+        <div class="acc-actions">
+          <a href="#contact-offer-parcours3" class="acc-btn">Choisir cette formule</a>
+          <a href="#parcours-tarif" class="acc-more">Voir le détail des séances</a>
+        </div>
+      </article>
+    </div>
+    <p class="acc-foot">Vous hésitez sur la durée ? Commencez par les fondations, vous pourrez prolonger ensuite. Vous pouvez aussi <a href="#audit">faire le questionnaire</a> pour qu'on choisisse ensemble à partir de votre profil, ou <a href="#contact">m'appeler 20 minutes</a>.</p>
   </div>
 </section>
 
@@ -2327,7 +2455,7 @@
         <h5>Navigation</h5>
         <ul>
           <li><a href="#accueil">Accueil</a></li>
-          <li><a href="#parcours">L'accompagnement</a></li>
+          <li><a href="#parcours">Les accompagnements</a></li>
           <li><a href="#audit">S'évaluer</a></li>
           <li><a href="#contact">Contact</a></li>
         </ul>
@@ -2515,15 +2643,29 @@
 <section id="tarif" data-screen-label="06 Tarif">
   <div class="container">
     <div class="section-eyebrow reveal">§ Investir dans son parcours</div>
-    <h2 class="section-title reveal">Choisir <em>son parcours</em>.</h2>
+    <h2 class="section-title reveal">Un seul parcours, <em>choisir jusqu'où aller</em>.</h2>
 
-    <p class="section-lead reveal">Trois parcours progressifs et cumulatifs. Chacun reprend l'intégralité du précédent et ajoute une nouvelle échelle de travail — soi, les autres, le groupe.</p>
+    <p class="section-lead reveal">On avance toujours dans le même ordre : vous-même, puis les autres, puis le groupe. Chaque formule reprend la précédente et ajoute une échelle de travail. Vous choisissez simplement de vous arrêter à 2, 6 ou 10 mois.</p>
+
+    <div class="reveal"><div class="fz" role="img" aria-label="Un parcours de 10 mois : mois 1 et 2 avec vous-même, mois 3 à 6 avec les autres, mois 7 à 10 avec le groupe. On peut s'arrêter à 2, 6 ou 10 mois.">
+  <div class="fz-bar">
+    <div class="fz-seg s1" style="flex:2"><b>Mois 1 et 2</b><span>Avec vous-même</span></div>
+    <div class="fz-seg s2" style="flex:4"><b>Mois 3 à 6</b><span>Avec les autres</span></div>
+    <div class="fz-seg s3" style="flex:4"><b>Mois 7 à 10</b><span>Avec le groupe</span></div>
+  </div>
+  <div class="fz-stops">
+    <div class="fz-stop" style="left:20%"><i></i><strong>2 mois</strong><span>Les fondations</span></div>
+    <div class="fz-stop" style="left:60%"><i></i><strong>6 mois</strong><span>Vous et les autres</span></div>
+    <div class="fz-stop fz-end" style="left:100%"><i></i><strong>10 mois</strong><span>Le parcours complet</span></div>
+  </div>
+</div></div>
 
     <div class="tarif-grid reveal">
       <article class="tarif-card">
-        <div class="tarif-tag">Parcours 1 · Découverte</div>
-        <div class="tarif-name">Moi avec <em>moi-même</em></div>
-        <div class="tarif-baseline">Mieux se connaître pour mieux performer.</div>
+        <div class="tarif-tag">2 mois · Avec vous-même</div>
+        <div class="mb" aria-hidden="true"><i class="on" style="flex:2"></i><i class="" style="flex:4"></i><i class="" style="flex:4"></i></div>
+        <div class="tarif-name">Les <em>fondations</em></div>
+        <div class="tarif-baseline">Mieux vous connaître pour mieux performer.</div>
         <div class="tarif-price">
           <span class="tarif-amount">200<span class="tarif-amount-suffix">€/mois</span></span>
           <span class="tarif-unit"><strong>2 mois</strong> · 400 € au total<br/>5 séances d'1h · en visio</span>
@@ -2547,14 +2689,15 @@
           </ul>
         </div>
         <a href="#contact-offer-parcours1" class="tarif-cta tarif-cta--light">
-          Choisir le Parcours 1 <span class="arrow">→</span>
+          Choisir cette formule <span class="arrow">→</span>
         </a>
       </article>
 
       <article class="tarif-card featured">
-        <div class="tarif-tag">Parcours 2</div>
-        <div class="tarif-name">Moi avec <em>les autres</em></div>
-        <div class="tarif-baseline">Améliorer ses relations avec son entraîneur, ses coéquipiers et son staff.</div>
+        <div class="tarif-tag">6 mois · Vous-même, puis les autres</div>
+        <div class="mb" aria-hidden="true"><i class="on" style="flex:2"></i><i class="on" style="flex:4"></i><i class="" style="flex:4"></i></div>
+        <div class="tarif-name">Vous et <em>les autres</em></div>
+        <div class="tarif-baseline">Les fondations, puis vos relations avec votre entraîneur, vos coéquipiers et votre staff.</div>
         <div class="tarif-price">
           <span class="tarif-amount">175<span class="tarif-amount-suffix">€/mois</span></span>
           <span class="tarif-unit"><strong>6 mois</strong> · 1 050 € au total<br/>15 séances d'1h · en visio</span>
@@ -2562,7 +2705,7 @@
         <div class="tarif-section">
           <div class="ts-label">15 séances d'1h</div>
           <ul class="ts-list">
-            <li>Tout le Parcours 1</li>
+            <li>Les 2 mois des fondations</li>
             <li>10 séances de travail sur&nbsp;:</li>
             <li>Relation avec l'entraîneur</li>
             <li>Communication et émotions</li>
@@ -2579,14 +2722,15 @@
           </ul>
         </div>
         <a href="#contact-offer-parcours2" class="tarif-cta tarif-cta--primary">
-          Choisir le Parcours 2 <span class="arrow">→</span>
+          Choisir cette formule <span class="arrow">→</span>
         </a>
       </article>
 
       <article class="tarif-card">
-        <div class="tarif-tag">Parcours 3</div>
-        <div class="tarif-name">Moi avec <em>le groupe</em></div>
-        <div class="tarif-baseline">Trouver sa place dans le collectif et peser sur la dynamique de l'équipe.</div>
+        <div class="tarif-tag">10 mois · Les 3 échelles</div>
+        <div class="mb" aria-hidden="true"><i class="on" style="flex:2"></i><i class="on" style="flex:4"></i><i class="on" style="flex:4"></i></div>
+        <div class="tarif-name">Le parcours <em>complet</em></div>
+        <div class="tarif-baseline">Les 6 premiers mois, puis votre place dans le collectif et votre influence sur sa dynamique.</div>
         <div class="tarif-price">
           <span class="tarif-amount">150<span class="tarif-amount-suffix">€/mois</span></span>
           <span class="tarif-unit"><strong>10 mois</strong> · 1 500 € au total<br/>25 séances d'1h · en visio</span>
@@ -2594,7 +2738,7 @@
         <div class="tarif-section">
           <div class="ts-label">25 séances d'1h</div>
           <ul class="ts-list">
-            <li>Tout le Parcours 2</li>
+            <li>Les 6 mois précédents</li>
             <li>10 séances de travail sur&nbsp;:</li>
             <li>Ma place et mon rôle dans le groupe</li>
             <li>Motivation et émotions du vestiaire</li>
@@ -2611,14 +2755,14 @@
           </ul>
         </div>
         <a href="#contact-offer-parcours3" class="tarif-cta tarif-cta--light">
-          Choisir le Parcours 3 <span class="arrow">→</span>
+          Choisir cette formule <span class="arrow">→</span>
         </a>
       </article>
     </div>
 
     <p class="tarif-note reveal">
-      Les séances se déroulent <strong>en visio</strong>, où que vous soyez — et <strong>en présentiel</strong> si vous êtes dans le secteur de Pau.<br/>
-      Vous hésitez entre les parcours&nbsp;? <a href="#contact">Échangeons 20 minutes</a> pour voir ensemble lequel correspond à votre situation.
+      Les séances se déroulent <strong>en visio</strong> où que vous soyez, ou <strong>en présentiel</strong> si vous êtes dans le secteur de Pau.<br/>
+      Vous hésitez sur la durée&nbsp;? Commencez par les fondations, vous pourrez prolonger ensuite, ou <a href="#contact">échangeons 20 minutes</a> pour en parler.
     </p>
   </div>
 </section>
@@ -2660,7 +2804,7 @@
         <h5>Navigation</h5>
         <ul>
           <li><a href="#accueil">Accueil</a></li>
-          <li><a href="#parcours">L'accompagnement</a></li>
+          <li><a href="#parcours">Les accompagnements</a></li>
           <li><a href="#audit">S'évaluer</a></li>
           <li><a href="#contact">Contact</a></li>
         </ul>
@@ -2918,7 +3062,7 @@
         <h5>Navigation</h5>
         <ul>
           <li><a href="#accueil">Accueil</a></li>
-          <li><a href="#parcours">L'accompagnement</a></li>
+          <li><a href="#parcours">Les accompagnements</a></li>
           <li><a href="#audit">S'évaluer</a></li>
           <li><a href="#contact">Contact</a></li>
         </ul>
@@ -3044,18 +3188,18 @@
         <label>Vous me contactez pour…</label>
         <div class="offer-toggle" id="offerToggle">
           <label class="offer-opt">
-            <input type="radio" name="offre" value="Parcours 1 — Moi avec moi-même (400€ · 2 mois · 200€/mois)" data-offer="parcours1" />
-            <span class="lab">Parcours 1</span>
+            <input type="radio" name="offre" value="2 mois · Les fondations (400 € · 200 €/mois)" data-offer="parcours1" />
+            <span class="lab">2 mois · Les fondations</span>
             <span class="sub">200 €/mois · 2 mois</span>
           </label>
           <label class="offer-opt">
-            <input type="radio" name="offre" value="Parcours 2 — Moi avec les autres (1 050€ · 6 mois · 175€/mois)" data-offer="parcours2" />
-            <span class="lab">Parcours 2</span>
+            <input type="radio" name="offre" value="6 mois · Vous et les autres (1 050 € · 175 €/mois)" data-offer="parcours2" />
+            <span class="lab">6 mois · Vous et les autres</span>
             <span class="sub">175 €/mois · 6 mois</span>
           </label>
           <label class="offer-opt">
-            <input type="radio" name="offre" value="Parcours 3 — Moi avec le groupe (1 500€ · 10 mois · 150€/mois)" data-offer="parcours3" />
-            <span class="lab">Parcours 3</span>
+            <input type="radio" name="offre" value="10 mois · Le parcours complet (1 500 € · 150 €/mois)" data-offer="parcours3" />
+            <span class="lab">10 mois · Le parcours complet</span>
             <span class="sub">150 €/mois · 10 mois</span>
           </label>
           <label class="offer-opt">
@@ -3184,7 +3328,7 @@
         <h5>Navigation</h5>
         <ul>
           <li><a href="#accueil">Accueil</a></li>
-          <li><a href="#parcours">L'accompagnement</a></li>
+          <li><a href="#parcours">Les accompagnements</a></li>
           <li><a href="#audit">S'évaluer</a></li>
           <li><a href="#contact">Contact</a></li>
         </ul>
@@ -3235,7 +3379,7 @@
 <script>
 (function(){
 const D = {"parts": [["Toi et ton contexte", "Quelques repères pour savoir d'où tu pars."], ["Moi avec moi-même", "Ton pourquoi, tes valeurs, ta façon de vivre la pression et les émotions."], ["Moi avec les autres", "Comprendre les autres, te faire comprendre, emmener."], ["Moi avec le groupe", "Trouver ta place, traverser les tensions, performer ensemble."]], "partsv": [["Vous et votre contexte", "Quelques repères pour savoir d'où vous partez."], ["Moi avec moi-même", "Votre pourquoi, vos valeurs, votre façon de vivre la pression et les émotions."], ["Moi avec les autres", "Comprendre les autres, se faire comprendre, emmener."], ["Moi avec le groupe", "Trouver sa place, traverser les tensions, performer ensemble."]], "names": ["Autodétermination", "Authenticité", "Gestion émotionnelle", "Intelligence émotionnelle", "Leadership", "Cohésion", "Climat attentionnel", "Climat émotionnel", "Climat motivationnel"], "pil": ["Avec soi-même", "Avec soi-même", "Avec soi-même", "Avec les autres", "Avec les autres", "Avec le groupe", "Avec le groupe", "Avec le groupe", "Avec le groupe"], "versions": {"sportif": {"label": "Sportif", "items": [[0, "Je sais précisément pourquoi je pratique mon sport.", 0, 1], [1, "Je reste fidèle à ce que je suis, même un jour de compétition important.", 0, 1], [2, "J'identifie clairement mes émotions avant une compétition.", 0, 1], [0, "Je m'entraîne d'abord parce que j'aime ce que je fais.", 0, 1], [2, "Je dispose de stratégies pour revenir au calme rapidement.", 0, 1], [1, "Il m'arrive de jouer un rôle devant les autres athlètes.", 1, 1], [2, "Après une défaite ou une contre-performance, j'ai du mal à me remobiliser.", 1, 1], [0, "Il m'arrive de me demander pourquoi je continue, surtout dans les périodes difficiles.", 1, 1], [1, "J'ai besoin de paraître sûr de moi en toutes circonstances.", 1, 1], [2, "Je ressens le stress sans qu'il prenne le dessus.", 0, 1], [1, "Je connais mes valeurs et elles guident mes choix d'athlète.", 0, 1], [0, "Mes objectifs viennent de moi, pas de ce que les autres attendent de moi.", 0, 1], [0, "Je m'entraîne surtout pour être reconnu ou pour ne pas décevoir.", 1, 1], [1, "Ce que je dis vouloir et ce que je fais à l'entraînement vont dans le même sens.", 0, 1], [2, "Ma nervosité m'empêche parfois de faire ce que je sais faire.", 1, 1], [3, "Je perçois rapidement quand mon entraîneur ou un partenaire n'est pas dans son état habituel.", 0, 2], [4, "J'ose donner mon avis à mon entraîneur, même quand il ne va pas dans son sens.", 0, 2], [4, "Je prends des initiatives à l'entraînement sans attendre qu'on me le demande.", 0, 2], [3, "J'arrive à dire à mon entraîneur ce que je ressens vraiment.", 0, 2], [3, "J'ai du mal à comprendre ce que ressentent les autres athlètes de mon groupe.", 1, 2], [4, "J'ai du mal à prendre ma place dans le groupe.", 1, 2], [4, "Je sais montrer l'exemple aux plus jeunes ou aux nouveaux.", 0, 2], [3, "J'écoute un retour jusqu'au bout avant de réagir.", 0, 2], [4, "Je laisse les autres décider à ma place de ce qui est bon pour moi.", 1, 2], [3, "J'adapte ma façon de parler à l'état de la personne en face.", 0, 2], [5, "Je me sens à ma place dans mon groupe d'entraînement.", 0, 3], [6, "J'ai une routine qui m'aide à me concentrer avant une compétition.", 0, 3], [7, "Je remarque quand l'ambiance du groupe change.", 0, 3], [8, "Je mesure ma réussite à mes progrès autant qu'à mes résultats.", 0, 3], [8, "Seul le classement compte vraiment pour moi.", 1, 3], [7, "J'ai conscience que mon humeur influence celle des autres athlètes.", 0, 3], [6, "Je sais sur quoi porter mon attention pendant une compétition.", 0, 3], [5, "J'aide les autres athlètes quand ils en ont besoin.", 0, 3], [5, "Dans un sport individuel, le groupe ne compte pas vraiment pour moi.", 1, 3], [6, "Je me laisse facilement distraire par ce qui se passe autour de moi.", 1, 3], [7, "Il m'arrive de laisser ma frustration retomber sur les autres.", 1, 3], [8, "Je me fixe des objectifs de progrès précis à chaque période de la saison.", 0, 3], [8, "Je me compare sans arrêt aux autres athlètes.", 1, 3], [7, "Je contribue à une bonne ambiance, même quand ça va mal pour moi.", 0, 3], [6, "Je sais me relâcher entre deux temps forts pour garder de l'énergie.", 0, 3], [5, "Je partage volontiers des moments avec le groupe en dehors de l'entraînement.", 0, 3], [5, "Quand une tension apparaît dans le groupe, je préfère l'ignorer.", 1, 3], [6, "Après une erreur, j'ai du mal à revenir sur l'instant présent.", 1, 3], [7, "Quand un partenaire vit un moment difficile, je trouve comment le soutenir.", 0, 3], [8, "Je sais ce dont j'ai besoin pour rester motivé sur toute la saison.", 0, 3]], "closed": [{"part": 0, "block": "", "bv": "", "id": "anc", "type": "s", "max": 1, "t": "Depuis combien de temps pratiques-tu ton sport ?", "tv": "Depuis combien de temps pratiquez-vous votre sport ?", "o": ["Moins de 2 ans", "De 2 à 5 ans", "De 5 à 10 ans", "Plus de 10 ans"]}, {"part": 0, "block": "", "bv": "", "id": "public", "type": "s", "max": 1, "t": "Ton âge :", "tv": "Votre âge :", "o": ["Moins de 18 ans", "Entre 18 et 25 ans", "Plus de 25 ans"]}, {"part": 0, "block": "", "bv": "", "id": "niv", "type": "s", "max": 1, "t": "À quel niveau pratiques-tu ?", "tv": "À quel niveau pratiquez-vous ?", "o": ["Loisir", "Régional", "National", "International"]}, {"part": 0, "block": "", "bv": "", "id": "sit", "type": "s", "max": 1, "t": "Tu t'entraînes plutôt :", "tv": "Vous vous entraînez plutôt :", "o": ["Surtout seul", "Surtout avec un groupe", "Autant seul qu'en groupe"]}, {"part": 1, "block": "Ton pourquoi", "bv": "Votre pourquoi", "id": "moteur", "type": "s", "max": 1, "t": "Aujourd'hui, ce qui te fait le plus avancer :", "tv": "Aujourd'hui, ce qui vous fait le plus avancer :", "o": ["Le plaisir de pratiquer", "Le sens que je donne à mon engagement", "Ma propre progression", "Les résultats et la reconnaissance", "L'envie de ne pas décevoir"]}, {"part": 1, "block": "Ton pourquoi", "bv": "Votre pourquoi", "id": "besoin+", "type": "s", "max": 1, "t": "Parmi ces 3 besoins, lequel est le plus nourri aujourd'hui ?", "tv": "Parmi ces 3 besoins, lequel est le plus nourri aujourd'hui ?", "o": ["Autonomie : je fais mes propres choix", "Compétence : je me sens efficace", "Appartenance : je me sens relié aux autres"]}, {"part": 1, "block": "Ton pourquoi", "bv": "Votre pourquoi", "id": "besoin-", "type": "s", "max": 1, "t": "Et lequel te manque le plus ?", "tv": "Et lequel vous manque le plus ?", "o": ["Autonomie : je fais mes propres choix", "Compétence : je me sens efficace", "Appartenance : je me sens relié aux autres"]}, {"part": 1, "block": "Tes valeurs", "bv": "Vos valeurs", "id": "valeurs", "type": "m", "max": 3, "t": "Choisis les 3 valeurs qui guident le plus ta façon de pratiquer.", "tv": "Choisissez les 3 valeurs qui guident le plus votre façon de pratiquer.", "o": ["Respect", "Exigence", "Plaisir", "Partage", "Honnêteté", "Engagement", "Solidarité", "Humilité", "Liberté", "Dépassement de soi", "Bienveillance", "Équité"]}, {"part": 1, "block": "Tes valeurs", "bv": "Vos valeurs", "id": "accord", "type": "s", "max": 1, "t": "Au quotidien, tes actes sont-ils en accord avec ces valeurs ?", "tv": "Au quotidien, vos actes sont-ils en accord avec ces valeurs ?", "o": ["Presque toujours", "Souvent", "Parfois", "Rarement"]}, {"part": 1, "block": "Stress et confiance", "bv": "Stress et confiance", "id": "pression", "type": "m", "max": 3, "t": "Quelles situations te mettent le plus sous pression ? (3 au maximum)", "tv": "Quelles situations vous mettent le plus sous pression ? (3 au maximum)", "o": ["Les compétitions à enjeu", "Le regard des autres (entraîneur, proches, public)", "Les blessures ou la fatigue", "Les sélections", "Les mauvais résultats", "Concilier le sport avec les études ou le travail", "L'incertitude sur mon avenir sportif"]}, {"part": 1, "block": "Stress et confiance", "bv": "Stress et confiance", "id": "confiance", "type": "s", "max": 1, "t": "Face à ces situations, ta confiance en toi est plutôt :", "tv": "Face à ces situations, votre confiance en vous est plutôt :", "o": ["Stable, quoi qu'il arrive", "Haute mais fragile, elle dépend des résultats", "Basse, mais je fais avec", "Très variable selon les jours"]}, {"part": 1, "block": "Tes émotions", "bv": "Vos émotions", "id": "emo", "type": "s", "max": 1, "t": "L'émotion qui te met le plus en difficulté :", "tv": "L'émotion qui vous met le plus en difficulté :", "o": ["La colère ou la frustration", "L'anxiété", "La déception ou la tristesse", "La peur de l'échec", "L'excitation qui déborde"]}, {"part": 1, "block": "Tes émotions", "bv": "Vos émotions", "id": "reac", "type": "s", "max": 1, "t": "Quand une émotion monte fort, tu as plutôt tendance à :", "tv": "Quand une émotion monte fort, vous avez plutôt tendance à :", "o": ["La laisser sortir sur le moment", "La garder pour moi", "La reconnaître et la réguler", "Passer à autre chose sans y repenser"]}, {"part": 2, "block": "", "bv": "", "id": "rel", "type": "s", "max": 1, "t": "Avec ton entraîneur, ce qui est le plus difficile pour toi :", "tv": "Avec votre entraîneur, ce qui est le plus difficile pour vous :", "o": ["Lui dire ce que je ressens", "Comprendre ce qu'il attend de moi", "Accepter ses retours", "Donner mon avis", "Rien de particulier"]}, {"part": 2, "block": "", "bv": "", "id": "style", "type": "s", "max": 1, "t": "Le style d'entraîneur qui te fait le plus progresser :", "tv": "Le style d'entraîneur qui vous fait le plus progresser :", "o": ["Directif : il décide et explique", "Participatif : il décide avec moi", "Délégatif : il me laisse décider", "Ça dépend des situations"]}, {"part": 2, "block": "", "bv": "", "id": "difficile", "type": "s", "max": 1, "t": "Quand tu dois dire quelque chose de difficile, tu :", "tv": "Quand vous devez dire quelque chose de difficile, vous :", "o": ["Je le dis directement, quitte à blesser", "Je le dis en prenant des précautions", "J'attends le bon moment, parfois trop longtemps", "J'évite d'en parler"]}, {"part": 3, "block": "", "bv": "", "id": "etape", "type": "s", "max": 1, "t": "Aujourd'hui, ton groupe d'entraînement ressemble plutôt à :", "tv": "Aujourd'hui, votre groupe d'entraînement ressemble plutôt à :", "o": ["Un groupe qui se découvre", "Un groupe où des tensions apparaissent", "Un groupe qui trouve ses règles", "Un groupe qui performe ensemble", "Un groupe qui change beaucoup ou se sépare"]}, {"part": 3, "block": "", "bv": "", "id": "place", "type": "s", "max": 1, "t": "Ta place dans le groupe :", "tv": "Votre place dans le groupe :", "o": ["Je me sens pleinement à ma place", "J'ai ma place mais je reste en retrait", "Je cherche encore ma place", "Je me sens à l'écart"]}, {"part": 3, "block": "", "bv": "", "id": "tensions", "type": "s", "max": 1, "t": "Les tensions dans le groupe sont plutôt :", "tv": "Les tensions dans le groupe sont plutôt :", "o": ["Rares", "Présentes mais réglées", "Fréquentes", "Présentes mais jamais dites"]}]}}};
-const CFG = {"title": "Sportifs", "versions": ["sportif"], "vous": true, "site": "Site sportifs", "offers": ["Le Parcours 1 · Moi avec moi-même", "Le Parcours 2 · Moi avec les autres", "Le Parcours 3 · Moi avec le groupe", "Je ne sais pas encore, j'en parlerai avec Lilian"], "booking": ""};
+const CFG = {"title": "Sportifs", "versions": ["sportif"], "vous": true, "site": "Site sportifs", "offers": ["2 mois · Les fondations", "6 mois · Vous et les autres", "10 mois · Le parcours complet", "Je ne sais pas encore, j'en parlerai avec Lilian"], "booking": ""};
 const MAIL = "lilian.lpmental@gmail.com";
 const VS = CFG.vous;
 const T = VS ? {
